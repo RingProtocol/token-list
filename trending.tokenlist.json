@@ -4,11 +4,11 @@
   "keywords": [
     "hot"
   ],
-  "timestamp": "2026-12-08T23:22:16.955Z",
+  "timestamp": "2026-12-09T10:40:28.710Z",
   "version": {
     "major": 1,
     "minor": 0,
-    "patch": 244
+    "patch": 245
   },
   "tokens": [
     {
@@ -94,15 +94,28 @@
     },
     {
       "chainId": 1,
-      "address": "0x419D0d8BdD9aF5e606Ae2232ed285Aff190E711b",
-      "name": "FUNToken",
-      "symbol": "FUN",
-      "decimals": 8,
-      "logoURI": "https://assets.coingecko.com/coins/images/761/large/FUN.png?1696501914",
+      "address": "0xC669928185DbCE49d2230CC9B0979BE6DC797957",
+      "name": "BitTorrent(New)",
+      "symbol": "BTT",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/22457/large/btt_logo.png?1696521780",
       "extensions": {
-        "fewWrappedAddress": "0xCf4c96D300aAbe04D521A4bCa240c1c771470021",
-        "fewName": "Few Wrapped FUNToken",
-        "fewSymbol": "fwFUN"
+        "fewWrappedAddress": "0x598e10D2084471bd4b3316faCc4751DAc8F8C91d",
+        "fewName": "Few Wrapped BitTorrent(New)",
+        "fewSymbol": "fwBTT"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x21BfBDa47A0B4B5b1248c767Ee49F7caA9B23697",
+      "name": "OVR",
+      "symbol": "OVR",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/13429/large/LOGO-OVER-ICON-200X200PX.png?1699396496",
+      "extensions": {
+        "fewWrappedAddress": "0xE3333F2fd42291f23D5CC5D396632FCEfc5000D1",
+        "fewName": "Few Wrapped OVR",
+        "fewSymbol": "fwOVR"
       }
     },
     {
@@ -120,67 +133,158 @@
     },
     {
       "chainId": 1,
-      "address": "0x57e114B691Db790C35207b2e685D4A43181e6061",
-      "name": "ENA",
-      "symbol": "ENA",
+      "address": "0x643C4E15d7d62Ad0aBeC4a9BD4b001aA3Ef52d66",
+      "name": "Syrup",
+      "symbol": "Syrup",
       "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/45e0f70b-ba1a-429f-bfa1-4153e359ee781712324414758.png",
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/33824.png",
       "extensions": {
-        "fewWrappedAddress": "0xA19cB4c1cC02252861C9Caa9b823CCe18E13789d",
-        "fewName": "Few Wrapped ENA",
-        "fewSymbol": "fwENA"
+        "fewWrappedAddress": "0x679938EfBd7021461a2Fa5E39417bA5f9F03df44",
+        "fewName": "Few Wrapped Syrup",
+        "fewSymbol": "fwSyrup"
       }
     },
     {
       "chainId": 1,
-      "address": "0x940a2dB1B7008B6C776d4faaCa729d6d4A4AA551",
-      "name": "Dusk Network",
-      "symbol": "DUSK",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/5217/large/image_widget_biddfvxd454b1.png?1696505726",
+      "address": "0x64aa3364F17a4D01c6f1751Fd97C2BD3D7e7f1D5",
+      "name": "Olympus v2",
+      "symbol": "OHM",
+      "decimals": 9,
+      "logoURI": "https://assets.coingecko.com/coins/images/14483/large/token_OHM_%281%29.png?1696514169",
       "extensions": {
-        "fewWrappedAddress": "0x210Bd08Ed58a4c165C3dD95D7AD13bE02C183AD7",
-        "fewName": "Few Wrapped Dusk Network",
-        "fewSymbol": "fwDUSK"
+        "fewWrappedAddress": "0xb0A22D2138E924990DE1cc8179D17e5f25eB2670",
+        "fewName": "Few Wrapped Olympus v2",
+        "fewSymbol": "fwOHM"
       }
     },
     {
       "chainId": 1,
-      "address": "0x8C9984B06281f1CA9416e493c2E602AaB08513db",
-      "name": "Sectora",
-      "symbol": "SECT",
+      "address": "0x6985884C4392D348587B19cb9eAAf157F13271cd",
+      "name": "LayerZero",
+      "symbol": "ZRO",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102178857/large/sectora-200x200.png?1790513094",
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/26997.png",
       "extensions": {
-        "fewWrappedAddress": "0x75Feef02642b71A90142827e7e95F126F0c72BC1",
-        "fewName": "Few Wrapped Sectora",
-        "fewSymbol": "fwSECT"
+        "fewWrappedAddress": "0xD8ef8eE3c0e4838B2B61cF6709fFb79b6aa7e500",
+        "fewName": "Few Wrapped LayerZero",
+        "fewSymbol": "fwZRO"
       }
     },
     {
       "chainId": 1,
-      "address": "0xdeF1b2D939EdC0E4d35806c59b3166F790175afe",
-      "name": "Infinex",
-      "symbol": "INX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/70868/large/infinex.png?1764322875",
+      "address": "0x0f7dC5D02CC1E1f5Ee47854d534D332A1081cCC8",
+      "name": "Pepes Dog",
+      "symbol": "ZEUS",
+      "decimals": 9,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/56021/large/Pepes_Dog.jpg?1748024354",
       "extensions": {
-        "fewWrappedAddress": "0x6E0667B4371e2c0c0d937ee214393A320Fb133b1",
-        "fewName": "Few Wrapped Infinex",
-        "fewSymbol": "fwINX"
+        "fewWrappedAddress": "0xA0A30e1E5a492624c2f3E14476FD26f867783091",
+        "fewName": "Few Wrapped Pepes Dog",
+        "fewSymbol": "fwZEUS"
       }
     },
     {
       "chainId": 1,
-      "address": "0xf326C8c9A691319f6330e27aa4A39F2d22C88dC5",
-      "name": "Zest",
-      "symbol": "ZEST",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/40008.png",
+      "address": "0x26E550AC11B26f78A04489d5F20f24E3559f7Dd9",
+      "name": "Kekius Maximus",
+      "symbol": "KEKIUS",
+      "decimals": 9,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/52791/large/Untitled_design.png?1734292733",
       "extensions": {
-        "fewWrappedAddress": "0x02B7F504c2B2374D4FAFaD5f6285B7E71fAB70EA",
-        "fewName": "Few Wrapped Zest",
-        "fewSymbol": "fwZEST"
+        "fewWrappedAddress": "0x39eD0346c07A723AcD4E0729D8Faae392F214093",
+        "fewName": "Few Wrapped Kekius Maximus",
+        "fewSymbol": "fwKEKIUS"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xE172e9B6cfBeeB5593bDcE3f077356FDb33af904",
+      "name": "Interfold",
+      "symbol": "FOLD",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174402/large/fold.jpg?1783586823",
+      "extensions": {
+        "fewWrappedAddress": "0x5fE4488854D71da1Fccf053144674c9E16d32453",
+        "fewName": "Few Wrapped Interfold",
+        "fewSymbol": "fwFOLD"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xA849EaaE994fb86Afa73382e9Bd88c2B6b18Dc71",
+      "name": "MVL",
+      "symbol": "MVL",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/3476/large/mass-vehicle-ledger.png?1696504164",
+      "extensions": {
+        "fewWrappedAddress": "0xC77E8ef663a5C2ED6715686857FdEf7032d0AF95",
+        "fewName": "Few Wrapped MVL",
+        "fewSymbol": "fwMVL"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x41545f8b9472D758bB669ed8EaEEEcD7a9C4Ec29",
+      "name": "Forta",
+      "symbol": "FORT",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/25060/large/Forta_lgo_%281%29.png?1696524210",
+      "extensions": {
+        "fewWrappedAddress": "0x32B455ebB10eEB4eA305fc8BE52E82293483B405",
+        "fewName": "Few Wrapped Forta",
+        "fewSymbol": "fwFORT"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xff56Cc6b1E6dEd347aA0B7676C85AB0B3D08B0FA",
+      "name": "Orbs",
+      "symbol": "ORBS",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/3835.png",
+      "extensions": {
+        "fewWrappedAddress": "0xed569bc70484ab970d62B870838A7d65758F53aB",
+        "fewName": "Few Wrapped Orbs",
+        "fewSymbol": "fwORBS"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xE957ea0b072910f508dD2009F4acB7238C308E29",
+      "name": "Ethcoin",
+      "symbol": "ETHC",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/3421ded8-1bf8-4f20-80b2-3fa5af357c19.jpg",
+      "extensions": {
+        "fewWrappedAddress": "0x3c3C900df986d96EB6DCc0B92623D457ADF61D5f",
+        "fewName": "Few Wrapped Ethcoin",
+        "fewSymbol": "fwETHC"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x4691937a7508860F876c9c0a2a617E7d9E945D4B",
+      "name": "WOO Network",
+      "symbol": "WOO",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/12921/large/WOO_Logos_2023_Profile_Pic_WOO.png?1696512709",
+      "extensions": {
+        "fewWrappedAddress": "0x7b0F1aE295BB6548FbFd62f7BCaE7F26f6d2E356",
+        "fewName": "Few Wrapped WOO Network",
+        "fewSymbol": "fwWOO"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x3632DEa96A953C11dac2f00b4A05a32CD1063fAE",
+      "name": "Circle Internet Group (Ondo Tokenized)",
+      "symbol": "CRCLon",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68595/large/crclon_160x160.png?1756129889",
+      "extensions": {
+        "fewWrappedAddress": "0xA9B48144D457294340f1e87824D84024825B66d5",
+        "fewName": "Few Wrapped Circle Internet Group (Ondo To",
+        "fewSymbol": "fwCRCLon"
       }
     },
     {
@@ -198,249 +302,54 @@
     },
     {
       "chainId": 1,
-      "address": "0x423f4e6138E475D85CF7Ea071AC92097Ed631eea",
-      "name": "Pond Coin",
-      "symbol": "PNDC",
+      "address": "0xA974c709cFb4566686553a20790685A47acEAA33",
+      "name": "Mixin",
+      "symbol": "XIN",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/31215/large/pond-coin.jpeg?1696530042",
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/2349.png",
       "extensions": {
-        "fewWrappedAddress": "0xF6092446602b4920326a35c16dd148dA80d1c57B",
-        "fewName": "Few Wrapped Pond Coin",
-        "fewSymbol": "fwPNDC"
+        "fewWrappedAddress": "0x1c2bD2E6563798A21A5728f972f10aE7649De3c3",
+        "fewName": "Few Wrapped Mixin",
+        "fewSymbol": "fwXIN"
       }
     },
     {
       "chainId": 1,
-      "address": "0x6f40d4A6237C257fff2dB00FA0510DeEECd303eb",
-      "name": "FLUID",
-      "symbol": "FLUID",
+      "address": "0xDe30da39c46104798bB5aA3fe8B9e0e1F348163F",
+      "name": "Gitcoin",
+      "symbol": "GTC",
       "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/784a5f82-6c90-4793-9cd4-2a36e5a801d61784605046676.png",
+      "logoURI": "https://assets.coingecko.com/coins/images/15810/large/gitcoin.png?1696515429",
       "extensions": {
-        "fewWrappedAddress": "0x11ae90C143C310C891172C36a79742D0825A0257",
-        "fewName": "Few Wrapped FLUID",
-        "fewSymbol": "fwFLUID"
+        "fewWrappedAddress": "0x49E12ea3a20652d560AAb9930cd768e0dFcDb0b3",
+        "fewName": "Few Wrapped Gitcoin",
+        "fewSymbol": "fwGTC"
       }
     },
     {
       "chainId": 1,
-      "address": "0xB30FE1Cf884B48a22a50D22a9282004F2c5E9406",
-      "name": "Grove",
-      "symbol": "Grove",
+      "address": "0x9AAb071B4129B083B01cB5A0Cb513Ce7ecA26fa5",
+      "name": "HUNT",
+      "symbol": "HUNT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174315/large/Grove_Token_Yellow_No-Stroke_1.png?1783091447",
+      "logoURI": "https://assets.coingecko.com/coins/images/7989/large/HUNT.png?1696508215",
       "extensions": {
-        "fewWrappedAddress": "0xFf01dda1464E603945e968AC22F7678A8DB0B898",
-        "fewName": "Few Wrapped Grove",
-        "fewSymbol": "fwGrove"
+        "fewWrappedAddress": "0x352BF26a5870798e78F37F713f502aA38917d7Fd",
+        "fewName": "Few Wrapped HUNT",
+        "fewSymbol": "fwHUNT"
       }
     },
     {
       "chainId": 1,
-      "address": "0x86ed939B500E121C0C5f493F399084Db596dAd20",
-      "name": "SpaceChain",
-      "symbol": "SPC",
+      "address": "0x43Dfc4159D86F3A37A5A4B3D4580b888ad7d4DDd",
+      "name": "DODO",
+      "symbol": "DODO",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/6659/large/Spacechain.jpg?1696507004",
+      "logoURI": "https://assets.coingecko.com/coins/images/12651/large/dodo_logo.png?1696512458",
       "extensions": {
-        "fewWrappedAddress": "0xB1FFAb3dE5d656DE60274D64D779E29d094e49AD",
-        "fewName": "Few Wrapped SpaceChain",
-        "fewSymbol": "fwSPC"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x4e3FBD56CD56c3e72c1403e103b45Db9da5B9D2B",
-      "name": "Convex Finance",
-      "symbol": "CVX",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/15585/large/convex.png?1696515221",
-      "extensions": {
-        "fewWrappedAddress": "0xec6b273b6B344fb713BF33F7d7B224f42fca8c6b",
-        "fewName": "Few Wrapped Convex Finance",
-        "fewSymbol": "fwCVX"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x1776e1F26f98b1A5dF9cD347953a26dd3Cb46671",
-      "name": "Numeraire",
-      "symbol": "NMR",
-      "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0x1776e1F26f98b1A5dF9cD347953a26dd3Cb46671/logo.png",
-      "extensions": {
-        "fewWrappedAddress": "0xf66F40e027Af1EB604D1d761E2142C51f0Bc9c5f",
-        "fewName": "Few Wrapped Numeraire",
-        "fewSymbol": "fwNMR"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0xa6C0c097741D55ECd9a3A7DeF3A8253fD022ceB9",
-      "name": "AVA",
-      "symbol": "AVA",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/3014/large/AVA_Logo_160x160px_Black.png?1696503750",
-      "extensions": {
-        "fewWrappedAddress": "0xc2470aD9c829bA57Ab85A7B956CF9f1961aCAc32",
-        "fewName": "Few Wrapped AVA",
-        "fewSymbol": "fwAVA"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x30D20208d987713f46DFD34EF128Bb16C404D10f",
-      "name": "Stader",
-      "symbol": "SD",
-      "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/8173c427-2610-4697-888b-55d2c6d3eb6b.webp",
-      "extensions": {
-        "fewWrappedAddress": "0x1d521247CfE986fD44F4429C835e6F989E9Ae4dA",
-        "fewName": "Few Wrapped Stader",
-        "fewSymbol": "fwSD"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x7Cf9a80db3B29eE8efE3710AadB7b95270572d47",
-      "name": "Nillion",
-      "symbol": "NIL",
-      "decimals": 6,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/39082/large/nillion.jpg?1723033507",
-      "extensions": {
-        "fewWrappedAddress": "0xA0B8b4Bec5Be9C10f331F4262761951E113143eE",
-        "fewName": "Few Wrapped Nillion",
-        "fewSymbol": "fwNIL"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x579CEa1889991f68aCc35Ff5c3dd0621fF29b0C9",
-      "name": "IQ",
-      "symbol": "IQ",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/5010/large/YAIS3fUh.png?1696505542",
-      "extensions": {
-        "fewWrappedAddress": "0xc02b2F29470C120aa5BE43fC16eCbdB52006f67a",
-        "fewName": "Few Wrapped IQ",
-        "fewSymbol": "fwIQ"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0xc00e94Cb662C3520282E6f5717214004A7f26888",
-      "name": "Compound",
-      "symbol": "COMP",
-      "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xc00e94Cb662C3520282E6f5717214004A7f26888/logo.png",
-      "extensions": {
-        "fewWrappedAddress": "0x5E4dAD64E3e0302476Fba7126aA9873Eff19164A",
-        "fewName": "Few Wrapped Compound",
-        "fewSymbol": "fwCOMP"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0xE172e9B6cfBeeB5593bDcE3f077356FDb33af904",
-      "name": "Interfold",
-      "symbol": "FOLD",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174402/large/fold.jpg?1783586823",
-      "extensions": {
-        "fewWrappedAddress": "0x5fE4488854D71da1Fccf053144674c9E16d32453",
-        "fewName": "Few Wrapped Interfold",
-        "fewSymbol": "fwFOLD"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0xb2000000000000000000007d16372840dF4dAbbe",
-      "name": "Palantir Technologies Inc.",
-      "symbol": "PLTRc",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102178880/large/PLTR.png?1790582134",
-      "extensions": {
-        "fewWrappedAddress": "0xBdbc7256D10c3Bf75c786F2AA10A740A2CD13fBC",
-        "fewName": "Few Wrapped Palantir Technologies Inc.",
-        "fewSymbol": "fwPLTRc"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0xb200000000000000000000C2e324d24d7eEcd1fb",
-      "name": "Apple Inc.",
-      "symbol": "AAPL",
-      "decimals": 8,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/04c0b329-256b-4ee5-94b2-7dad60a063fe1787803423956.png",
-      "extensions": {
-        "fewWrappedAddress": "0x89609D293b94F34F072Cd8f07C39BaBD5AD5d79E",
-        "fewName": "Few Wrapped Apple Inc.",
-        "fewSymbol": "fwAAPL"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0xa53887F7e7c1bf5010b8627F1C1ba94fE7a5d6E0",
-      "name": "Rainbow",
-      "symbol": "RNBW",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/69445/large/RNBW-200px.png?1770053251",
-      "extensions": {
-        "fewWrappedAddress": "0xe31455532c22500Cb1cb3AE825690C833aBB9F92",
-        "fewName": "Few Wrapped Rainbow",
-        "fewSymbol": "fwRNBW"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0x74ccbe53F77b08632ce0CB91D3A545bF6B8E0979",
-      "name": "Fantom Bomb",
-      "symbol": "fBOMB",
-      "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/6c7ec586-c337-4628-a271-1e6425b45fd41694429447358.png",
-      "extensions": {
-        "fewWrappedAddress": "0x0D15b9389180A44D67A6a6a2ec121037839cF986",
-        "fewName": "Few Wrapped Fantom Bomb",
-        "fewSymbol": "fwfBOMB"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0x7297968FFb753dd12e4f6B1f18d9865c76707FC2",
-      "name": "Zest",
-      "symbol": "ZEST",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/40008.png",
-      "extensions": {
-        "fewWrappedAddress": "0x90787E5e9e0724eDF8Df4206AB779043112CC5b8",
-        "fewName": "Few Wrapped Zest",
-        "fewSymbol": "fwZEST"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0x6cd905dF2Ed214b22e0d48FF17CD4200C1C6d8A3",
-      "name": "Intuition",
-      "symbol": "TRUST",
-      "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/5f3259ee-663f-4be2-850f-e52fd2c38bce1762331116866.jpg",
-      "extensions": {
-        "fewWrappedAddress": "0x2700d3dEcFD3318fF2f06482D631344b58e08149",
-        "fewName": "Few Wrapped Intuition",
-        "fewSymbol": "fwTRUST"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0x0FfebC403F2d3dd9EA5501ca03916E98967aCB2D",
-      "name": "Portal",
-      "symbol": "PORTAL",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/29555.png",
-      "extensions": {
-        "fewWrappedAddress": "0x59A633Ec3e7C81e11D5198C195D7Fd03ce57D967",
-        "fewName": "Few Wrapped Portal",
-        "fewSymbol": "fwPORTAL"
+        "fewWrappedAddress": "0x49EE9b46bC22aC8Aa74f6444A0B1a4DeAF4082ce",
+        "fewName": "Few Wrapped DODO",
+        "fewSymbol": "fwDODO"
       }
     },
     {
@@ -458,41 +367,158 @@
     },
     {
       "chainId": 8453,
-      "address": "0x16332535E2c27da578bC2e82bEb09Ce9d3C8EB07",
-      "name": "ClawBank",
-      "symbol": "ClawBank",
+      "address": "0x3fDa9cc61B1FEf8b2fFd715F0A9EeF7182e48F37",
+      "name": "Phenom",
+      "symbol": "PHNM",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102172948/large/X_Prof_pic.jpg?1776782170",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102172014/large/dextools-avatar.png?1770961112",
       "extensions": {
-        "fewWrappedAddress": "0x0F1d59218cA8909F76bc27423B7E956a922667eF",
-        "fewName": "Few Wrapped ClawBank",
-        "fewSymbol": "fwClawBank"
+        "fewWrappedAddress": "0x5ec2BEE7Ae8601cdcd84A8cd95e63306AB11da9B",
+        "fewName": "Few Wrapped Phenom",
+        "fewSymbol": "fwPHNM"
       }
     },
     {
       "chainId": 8453,
-      "address": "0x4bfc3374768F88dB94cDD8f3b21C85E74872b6cB",
-      "name": "X PAY",
-      "symbol": "XPAY",
+      "address": "0x5875eEE11Cf8398102FdAd704C9E96607675467a",
+      "name": "sUSDS",
+      "symbol": "sUSDS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/52721/large/sUSDS_Coin.png?1734086971",
+      "extensions": {
+        "fewWrappedAddress": "0xba3A10F8c91C9c80DA42120a205E5528B3a0df5A",
+        "fewName": "Few Wrapped sUSDS",
+        "fewSymbol": "fwsUSDS"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x5b2193fDc451C1f847bE09CA9d13A4Bf60f8c86B",
+      "name": "Superform",
+      "symbol": "UP",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/70945/large/superform.png?1764747920",
+      "extensions": {
+        "fewWrappedAddress": "0x4690F3Ba2398D869492031302CCc63a39A87ec7E",
+        "fewName": "Few Wrapped Superform",
+        "fewSymbol": "fwUP"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x176383016BB310C9f1C180DC6729d5E28104e602",
+      "name": "Daydreams",
+      "symbol": "dreams",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/53838/large/ddpfp.png?1758168085",
+      "extensions": {
+        "fewWrappedAddress": "0x5cd07bAB70D0338e393f8c140C8B87214BC0F3B9",
+        "fewName": "Few Wrapped Daydreams",
+        "fewSymbol": "fwdreams"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x7d5e3A991e228c3928ee9341Cc874Ea34B5d2A83",
+      "name": "GEP",
+      "symbol": "GEP",
+      "decimals": 18,
+      "logoURI": "",
+      "extensions": {
+        "fewWrappedAddress": "0x7A9464055c24b0468cC3105F4B232a93571eB61f",
+        "fewName": "Few Wrapped GEP",
+        "fewSymbol": "fwGEP"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0xAC1Bd2486aAf3B5C0fc3Fd868558b082a531B2B4",
+      "name": "Toshi",
+      "symbol": "TOSHI",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/5fe1a903-0677-4340-89cf-520adb7842f61736994823649.png",
+      "extensions": {
+        "fewWrappedAddress": "0x8d990c2250c453057D0C28fb695575e3318716bA",
+        "fewName": "Few Wrapped Toshi",
+        "fewSymbol": "fwTOSHI"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x5bE75e3b0aFf5D1A042A5363Ae36AcB1d6d755ea",
+      "name": "Axis Token",
+      "symbol": "AXIS",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/a02227ef-cdd8-44f0-a7fa-3a4a67e212201792580898826.jpg",
+      "extensions": {
+        "fewWrappedAddress": "0xcCdE1Bca3943f795b67eD5ad3523b89f1d00eE5e",
+        "fewName": "Few Wrapped Axis Token",
+        "fewSymbol": "fwAXIS"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0xaB36452DbAC151bE02b16Ca17d8919826072f64a",
+      "name": "Reserve Rights",
+      "symbol": "RSR",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/8365/large/rsr.png?1696508558",
+      "extensions": {
+        "fewWrappedAddress": "0xaF8a2F59335870c53a71E32256173D42E398Bb65",
+        "fewName": "Few Wrapped Reserve Rights",
+        "fewSymbol": "fwRSR"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x7631801315403b6aD27E4f956C18E69D3B5fe5B7",
+      "name": "Quantum Resistant Bitcoin",
+      "symbol": "QBTC",
       "decimals": 9,
       "logoURI": "",
       "extensions": {
-        "fewWrappedAddress": "0x4da77CDEa268Ec56fba356f7Fc4af5a373C43682",
-        "fewName": "Few Wrapped X PAY",
-        "fewSymbol": "fwXPAY"
+        "fewWrappedAddress": "0xb6f561bfB1efc2AF6dAcB6A4aDD20eAb5E69ABdc",
+        "fewName": "Few Wrapped Quantum Resistant Bitcoin",
+        "fewSymbol": "fwQBTC"
       }
     },
     {
       "chainId": 8453,
-      "address": "0xB200000000000000000000Fc737aeA6196aB5a4c",
-      "name": "Broadcom Inc.",
-      "symbol": "AVGOc",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102179166/large/AVGOc-icon-200.png?1791299678",
+      "address": "0x0FfebC403F2d3dd9EA5501ca03916E98967aCB2D",
+      "name": "Portal",
+      "symbol": "PORTAL",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/29555.png",
       "extensions": {
-        "fewWrappedAddress": "0xCBcB5196b9EC0961EE3Bf4F14Fb852583ad1c55A",
-        "fewName": "Few Wrapped Broadcom Inc.",
-        "fewSymbol": "fwAVGOc"
+        "fewWrappedAddress": "0x59A633Ec3e7C81e11D5198C195D7Fd03ce57D967",
+        "fewName": "Few Wrapped Portal",
+        "fewSymbol": "fwPORTAL"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0xB1a03EdA10342529bBF8EB700a06C60441fEf25d",
+      "name": "Mr. Miggles",
+      "symbol": "MIGGLES",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/32289.png",
+      "extensions": {
+        "fewWrappedAddress": "0xc0C35181894021400dB8421E5A7e5815f17AA18e",
+        "fewName": "Few Wrapped Mr. Miggles",
+        "fewSymbol": "fwMIGGLES"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x9e1028F5F1D5eDE59748FFceE5532509976840E0",
+      "name": "Compound",
+      "symbol": "COMP",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/83272afa-ee77-4975-a395-09dd3846ec721693636665263.png",
+      "extensions": {
+        "fewWrappedAddress": "0xE608072953ad437b49dD825B972087f6e6CBBa1D",
+        "fewName": "Few Wrapped Compound",
+        "fewSymbol": "fwCOMP"
       }
     },
     {
@@ -510,67 +536,54 @@
     },
     {
       "chainId": 8453,
-      "address": "0x6C240DDA6b5c336DF09A4D011139beAAa1eA2Aa2",
-      "name": "ether.fi governance token",
-      "symbol": "ETHFI",
+      "address": "0xF544251D25f3d243A36B07e7E7962a678f952691",
+      "name": "Tarot",
+      "symbol": "TAROT",
       "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/29814.png",
+      "logoURI": "https://assets.coingecko.com/coins/images/31800/large/TAROT.jpg?1696530615",
       "extensions": {
-        "fewWrappedAddress": "0x20a4ea3B5BE9313c0b70308aDFCA658AcF1d7590",
-        "fewName": "Few Wrapped ether.fi governance token",
-        "fewSymbol": "fwETHFI"
+        "fewWrappedAddress": "0xf981E756ee8D66f6684f19563046FFbe3B6BdA73",
+        "fewName": "Few Wrapped Tarot",
+        "fewSymbol": "fwTAROT"
       }
     },
     {
       "chainId": 8453,
-      "address": "0xF6e932Ca12afa26665dC4dDE7e27be02A7c02e50",
-      "name": "Mochi",
-      "symbol": "MOCHI",
+      "address": "0x16332535E2c27da578bC2e82bEb09Ce9d3C8EB07",
+      "name": "ClawBank",
+      "symbol": "ClawBank",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/33083/large/mochi200.png?1703024216",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102172948/large/X_Prof_pic.jpg?1776782170",
       "extensions": {
-        "fewWrappedAddress": "0xB32aD87B554ddF66AC8Ea0f00f68dEE66F2c1307",
-        "fewName": "Few Wrapped Mochi",
-        "fewSymbol": "fwMOCHI"
+        "fewWrappedAddress": "0x0F1d59218cA8909F76bc27423B7E956a922667eF",
+        "fewName": "Few Wrapped ClawBank",
+        "fewSymbol": "fwClawBank"
       }
     },
     {
       "chainId": 8453,
-      "address": "0xa69f80524381275A7fFdb3AE01c54150644c8792",
-      "name": "Superfluid Token",
-      "symbol": "SUP",
+      "address": "0x78E8CF657742e10eaC8F64007615AA741fC76414",
+      "name": "USDL Stablecoin",
+      "symbol": "USDL",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68697/large/sup.png?1756287343",
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/41a0ad0d-c561-44fd-ae71-15604d09b39a1784544343974.jpg",
       "extensions": {
-        "fewWrappedAddress": "0x9e09d4270654a3cA7a34a703E68ffD6F754560C3",
-        "fewName": "Few Wrapped Superfluid Token",
-        "fewSymbol": "fwSUP"
+        "fewWrappedAddress": "0x557A2A9297d394A79f80cB46e8eB007Bb5814CeD",
+        "fewName": "Few Wrapped USDL Stablecoin",
+        "fewSymbol": "fwUSDL"
       }
     },
     {
       "chainId": 8453,
-      "address": "0xb20000000000000000000058B8c947e44011dFE6",
-      "name": "Netflix Inc",
-      "symbol": "NFLXc",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102179189/large/NFLXc-icon-200.png?1791300891",
+      "address": "0xe5020A6d073a794B6E7f05678707dE47986Fb0b6",
+      "name": "Frax USD",
+      "symbol": "frxUSD",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/36039.png",
       "extensions": {
-        "fewWrappedAddress": "0x0764C83fbdA549c4D779c994C6F89541235dD171",
-        "fewName": "Few Wrapped Netflix Inc",
-        "fewSymbol": "fwNFLXc"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0xb200000000000000000000d9192b6B456483C2E8",
-      "name": "Amazon.com Inc.",
-      "symbol": "AMZNc",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102178280/large/amzn-200.png?1789233782",
-      "extensions": {
-        "fewWrappedAddress": "0x14A985e638e3cdB9a5DbC388DE5Bbe696A686488",
-        "fewName": "Few Wrapped Amazon.com Inc.",
-        "fewSymbol": "fwAMZNc"
+        "fewWrappedAddress": "0xb1ED04f20f11bbFFc61114e2B2220D3760072697",
+        "fewName": "Few Wrapped Frax USD",
+        "fewSymbol": "fwfrxUSD"
       }
     },
     {
@@ -588,80 +601,54 @@
     },
     {
       "chainId": 8453,
-      "address": "0xbF927b841994731C573BDF09ceB0c6B0Aa887cDd",
-      "name": "Velvet",
-      "symbol": "VELVET",
+      "address": "0x00000e7efa313F4E11Bfff432471eD9423AC6B30",
+      "name": "Hydrex",
+      "symbol": "HYDX",
       "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/37298.png",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69177/large/HYDX_logo_%282%29.png?1757748253",
       "extensions": {
-        "fewWrappedAddress": "0xC39C9a389B03b5A81b56Cd0F7795F20B7d2Fc9C7",
-        "fewName": "Few Wrapped Velvet",
-        "fewSymbol": "fwVELVET"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0xb2089A7069861C8D90c8dA3aaCAB8e9188C0C531",
-      "name": "Green",
-      "symbol": "GREEN",
-      "decimals": 8,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/28720.png",
-      "extensions": {
-        "fewWrappedAddress": "0x7AE593996a28EDbC524c723C4baBd5BF896a3228",
-        "fewName": "Few Wrapped Green",
-        "fewSymbol": "fwGREEN"
+        "fewWrappedAddress": "0x8CBC93ed8b18A1600ee8F024026dDD11EA955564",
+        "fewName": "Few Wrapped Hydrex",
+        "fewSymbol": "fwHYDX"
       }
     },
     {
       "chainId": 56,
-      "address": "0x1a4b499833A79A09ad7Cf1D42D7DacF71e92eb00",
-      "name": "Amazon",
-      "symbol": "AMZNB",
+      "address": "0x70f2EADf1CA1969FF42b0c78e9DA519e8937cbaF",
+      "name": "Edge",
+      "symbol": "EDGE",
       "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/40929.png",
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/39720.png",
       "extensions": {
-        "fewWrappedAddress": "0x8a9fEF5A0d5657b47e29F9bD77B04bAdF35eD07f",
-        "fewName": "Few Wrapped Amazon",
-        "fewSymbol": "fwAMZNB"
+        "fewWrappedAddress": "0x8fF4C07D350B99bABaC270979E4235081dCD8Ce9",
+        "fewName": "Few Wrapped Edge",
+        "fewSymbol": "fwEDGE"
       }
     },
     {
       "chainId": 56,
-      "address": "0x5eCa7E3DA51AB758021c3765d147a7Fcc7666666",
-      "name": "COCO AI",
-      "symbol": "COCO",
+      "address": "0x78573aB46e5436e126d3eA1fDEf8766Cce4Efd2b",
+      "name": "SHIB AGENT",
+      "symbol": "SHIB",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/11e6707b-a0d4-4c27-a04e-fe5e8a5511e2.jpg",
+      "extensions": {
+        "fewWrappedAddress": "0x0FA2D7C4c527bab344b42C115419dF26Dc1d8F25",
+        "fewName": "Few Wrapped SHIB AGENT",
+        "fewSymbol": "fwSHIB"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0xF83124947D6d3D6D2E7124f53cF47C3EeD6696b3",
+      "name": "XPUL",
+      "symbol": "XPUL",
       "decimals": 18,
       "logoURI": "",
       "extensions": {
-        "fewWrappedAddress": "0x30268Ef9Cb7903100185BB5025f6272F728A960a",
-        "fewName": "Few Wrapped COCO AI",
-        "fewSymbol": "fwCOCO"
-      }
-    },
-    {
-      "chainId": 56,
-      "address": "0x8dEdf84656fa932157e27C060D8613824e7979e3",
-      "name": "STBL_Token - STBL Governance Token",
-      "symbol": "STBL",
-      "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/66c4abf5-ba85-41d1-8414-b97684fc67991758023070577.jpg",
-      "extensions": {
-        "fewWrappedAddress": "0x7a2C8b82B7b9b2fdDDA0D9FCE2D2EE35875a3C4F",
-        "fewName": "Few Wrapped STBL_Token - STBL Governance T",
-        "fewSymbol": "fwSTBL"
-      }
-    },
-    {
-      "chainId": 56,
-      "address": "0x431a3BEE82E2ca41e49895CbECE5bB0F76A89b7A",
-      "name": "Apple",
-      "symbol": "AAPLB",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/40927.png",
-      "extensions": {
-        "fewWrappedAddress": "0x2D3DDa151a3EfC0c1d29626126e9a84C3769AE1A",
-        "fewName": "Few Wrapped Apple",
-        "fewSymbol": "fwAAPLB"
+        "fewWrappedAddress": "0x8E22024C6608627Fe273e65db588a754f3f3b8C6",
+        "fewName": "Few Wrapped XPUL",
+        "fewSymbol": "fwXPUL"
       }
     },
     {
@@ -679,145 +666,119 @@
     },
     {
       "chainId": 56,
-      "address": "0xE1531c085C7A1F7dF632db8E5B126dCFb3C29999",
-      "name": "HM",
-      "symbol": "HM",
+      "address": "0xB0f09ea9ae0515C3551080D4a745C8115aA30e37",
+      "name": "DAPPOS",
+      "symbol": "DOS",
       "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/b99357d6-ae1b-4b95-a483-5ce488c6b14e1786346448096.jpg",
+      "extensions": {
+        "fewWrappedAddress": "0x06935Db30e310CAf35645615c0787d3d0EC843bF",
+        "fewName": "Few Wrapped DAPPOS",
+        "fewSymbol": "fwDOS"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0x031b41e504677879370e9DBcF937283A8691Fa7f",
+      "name": "Fetch",
+      "symbol": "FET",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/5681/large/Fetch.jpg?1696506140",
+      "extensions": {
+        "fewWrappedAddress": "0xa6587029649F68c593026f2d2D4b71678E6c2A72",
+        "fewName": "Few Wrapped Fetch",
+        "fewSymbol": "fwFET"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0x7d814b9eD370Ec0a502EdC3267393bF62d891B62",
+      "name": "Bubblemaps",
+      "symbol": "BMT",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/90b962bf-aff1-4eed-b6b7-d3276d2c154b1741692323435.png",
+      "extensions": {
+        "fewWrappedAddress": "0x8F9656b5788936B3CE101FdD3DB03dD5335E3a6E",
+        "fewName": "Few Wrapped Bubblemaps",
+        "fewSymbol": "fwBMT"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0x76A50343c3Da7f87CA3Ca499d9A7096Bd433A968",
+      "name": "洋流",
+      "symbol": "小水滴",
+      "decimals": 9,
       "logoURI": "",
       "extensions": {
-        "fewWrappedAddress": "0x1E9498658e9716ae3E1372a80e4383E6D92684AB",
-        "fewName": "Few Wrapped HM",
-        "fewSymbol": "fwHM"
+        "fewWrappedAddress": "0x62e095486b497128A776a19aa0a4354f2A99AB47",
+        "fewName": "Few Wrapped 洋流",
+        "fewSymbol": "fw小水滴"
       }
     },
     {
       "chainId": 56,
-      "address": "0x5506599c722389A60580B5213ea1Da60D64754a1",
-      "name": "Zest",
-      "symbol": "ZEST",
+      "address": "0x6a2608Dabe09bc1128EEC7275B92DFB939D5Db3f",
+      "name": "Toshi",
+      "symbol": "TOSHI",
       "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/fae020d7-9ae7-456f-932c-4e45c89f39811779208795138.jpeg",
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/27750.png",
       "extensions": {
-        "fewWrappedAddress": "0xb277e29D2CF1543C4DA804A40b2A9040f748A567",
-        "fewName": "Few Wrapped Zest",
-        "fewSymbol": "fwZEST"
+        "fewWrappedAddress": "0xf7A29b063b41be174aa78879AcE73E0AEa830364",
+        "fewName": "Few Wrapped Toshi",
+        "fewSymbol": "fwTOSHI"
       }
     },
     {
       "chainId": 56,
-      "address": "0xaFCC12e4040615E7Afe9fb4330eB3D9120acAC05",
-      "name": "PirateCash",
-      "symbol": "PIRATE",
-      "decimals": 8,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/4460.png",
-      "extensions": {
-        "fewWrappedAddress": "0xF3231f08A894024785DfdD841401F1aA7418BD60",
-        "fewName": "Few Wrapped PirateCash",
-        "fewSymbol": "fwPIRATE"
-      }
-    },
-    {
-      "chainId": 56,
-      "address": "0x36F2FD027F5f27C59B8C6d64dF64bcC8E8C97777",
-      "name": "雪球",
-      "symbol": "雪球",
+      "address": "0x6CEd5c6d3F913b48D59Fa07AbBfe9060C409087C",
+      "name": "AntFun",
+      "symbol": "ANTFUN",
       "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/39353.png",
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/39094.png",
       "extensions": {
-        "fewWrappedAddress": "0x2d7F690B07aa4868Ca9c141F03427c70D5C0abe2",
-        "fewName": "Few Wrapped 雪球",
-        "fewSymbol": "fw雪球"
+        "fewWrappedAddress": "0x2a8E2eB06F324e3387CaABE203e3C9C0B8d73B7b",
+        "fewName": "Few Wrapped AntFun",
+        "fewSymbol": "fwANTFUN"
       }
     },
     {
       "chainId": 56,
-      "address": "0x80106cb3EAD06659A5ad19DF39D9b4733863B9b0",
-      "name": "Microsoft",
-      "symbol": "MSFTB",
+      "address": "0xB2D97C4ed2d0Ef452654F5CAB3da3735B5e6F3ab",
+      "name": "FIGHT",
+      "symbol": "FIGHT",
       "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/40589.png",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/70650/large/FIGHT_Token_Icon_200x200.png?1762972217",
       "extensions": {
-        "fewWrappedAddress": "0x829301d605defF5D0F2364250A6b75B25E5535C3",
-        "fewName": "Few Wrapped Microsoft",
-        "fewSymbol": "fwMSFTB"
+        "fewWrappedAddress": "0x1c7a42a1Bdd5c7b691aB8AC4747f4c5725eD4599",
+        "fewName": "Few Wrapped FIGHT",
+        "fewSymbol": "fwFIGHT"
       }
     },
     {
       "chainId": 56,
-      "address": "0xc07e1300dc138601FA6B0b59f8D0FA477e690589",
-      "name": "Quack AI Token",
-      "symbol": "Q",
+      "address": "0x81c3Ab2C7EE773aF2AC823b8CEF3c430ef11F039",
+      "name": "StarsAI",
+      "symbol": "StarsAI",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68793/large/quack_ai.png?1756615808",
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/cf360273-0fc7-42f3-a10c-d81376e32964.jpg",
       "extensions": {
-        "fewWrappedAddress": "0xf1bA2774fAc083B4b6dAF108cd9134667E224C2e",
-        "fewName": "Few Wrapped Quack AI Token",
-        "fewSymbol": "fwQ"
+        "fewWrappedAddress": "0x02e4A721d07810888439358DEC0a5F9af9470932",
+        "fewName": "Few Wrapped StarsAI",
+        "fewSymbol": "fwStarsAI"
       }
     },
     {
       "chainId": 56,
-      "address": "0x6cd3025F851F36e74937D4e652f6AE9D4b2E88cF",
-      "name": "Arkie",
-      "symbol": "ARKIE",
+      "address": "0x3d4f0513E8a29669B960f9dBcA61861548A9A760",
+      "name": "Banana For Scale",
+      "symbol": "$BANANA",
       "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/41784.png",
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/34118.png",
       "extensions": {
-        "fewWrappedAddress": "0x3fB9F05179b927ff11eFcdD47b26e9b12D6dec35",
-        "fewName": "Few Wrapped Arkie",
-        "fewSymbol": "fwARKIE"
-      }
-    },
-    {
-      "chainId": 56,
-      "address": "0xDf24f8c21Cb404B3031a450D8e049D6E39FC1fA5",
-      "name": "Billions Network Token",
-      "symbol": "BILL",
-      "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/c0cd8772-3677-4e34-aa8c-5abdba619e4e1777882062971.png",
-      "extensions": {
-        "fewWrappedAddress": "0xA64CE7C647811ef70C5f6AB55Fbf4617c60DfB81",
-        "fewName": "Few Wrapped Billions Network Token",
-        "fewSymbol": "fwBILL"
-      }
-    },
-    {
-      "chainId": 56,
-      "address": "0x544028231562a43b106FbceCA722B65Cb5C861b0",
-      "name": "OLY",
-      "symbol": "OLY",
-      "decimals": 9,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/38640.png",
-      "extensions": {
-        "fewWrappedAddress": "0xA6bf323aa8b9405bb7724c8429Dc078EdDc985d3",
-        "fewName": "Few Wrapped OLY",
-        "fewSymbol": "fwOLY"
-      }
-    },
-    {
-      "chainId": 56,
-      "address": "0x61fac5F038515572d6F42d4BcB6B581642753D50",
-      "name": "INFINIT",
-      "symbol": "IN",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/67941/large/infinit.jpg?1754390008",
-      "extensions": {
-        "fewWrappedAddress": "0xb95a0424A7e6E2b183fcb426f5408d3340922b23",
-        "fewName": "Few Wrapped INFINIT",
-        "fewSymbol": "fwIN"
-      }
-    },
-    {
-      "chainId": 56,
-      "address": "0xA5C8e1513B6A08334b479fe4D71F1253259469BE",
-      "name": "GUA",
-      "symbol": "GUA",
-      "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/8f6a2ba5-9430-479b-aa59-ffd8893766521764234219961.jpg",
-      "extensions": {
-        "fewWrappedAddress": "0xCe3A0305E83Dc446ff29FeFd35b00A606e1B66ad",
-        "fewName": "Few Wrapped GUA",
-        "fewSymbol": "fwGUA"
+        "fewWrappedAddress": "0x1DdFe6390f4F5a8862B85bC2A492810D13cbe1cD",
+        "fewName": "Few Wrapped Banana For Scale",
+        "fewSymbol": "fw$BANANA"
       }
     },
     {
@@ -835,6 +796,58 @@
     },
     {
       "chainId": 56,
+      "address": "0x4902C5ebc598265Ed2212b559B042De8a5Eeec3f",
+      "name": "CEA Industries",
+      "symbol": "BNCB",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42290.png",
+      "extensions": {
+        "fewWrappedAddress": "0x04E55898077bef9cCA636e4e328536f0E240E64d",
+        "fewName": "Few Wrapped CEA Industries",
+        "fewSymbol": "fwBNCB"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0x7C8D5502b544dDAf8852Fc46D1174E34876D545C",
+      "name": "Cea Industries",
+      "symbol": "BNC4",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/b2568877-2ead-4078-bfa0-368e8727a3a01788857296737.jpg",
+      "extensions": {
+        "fewWrappedAddress": "0x11c26ddDD476678c867606A1f86381b6B8a6cCfb",
+        "fewName": "Few Wrapped Cea Industries",
+        "fewSymbol": "fwBNC4"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0x9665F094D862f4d5c221843e019B463d3c607777",
+      "name": "牛逼",
+      "symbol": "牛逼",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/280652ae-5a9f-4c47-abea-d4d1f1203f9f.jpg",
+      "extensions": {
+        "fewWrappedAddress": "0x9993C73bEd4e7a28551B9066fF014009aF93b88B",
+        "fewName": "Few Wrapped 牛逼",
+        "fewSymbol": "fw牛逼"
+      }
+    },
+    {
+      "chainId": 56,
+      "address": "0xc9C8050639c4cC0DF159E0e47020d6e392191407",
+      "name": "MOS Token",
+      "symbol": "MOS",
+      "decimals": 18,
+      "logoURI": "",
+      "extensions": {
+        "fewWrappedAddress": "0xd8aF54a7280C137eC8392bDB5Df041B867Cfbb5A",
+        "fewName": "Few Wrapped MOS Token",
+        "fewSymbol": "fwMOS"
+      }
+    },
+    {
+      "chainId": 56,
       "address": "0x302DFaF2CDbE51a18d97186A7384e87CF599877D",
       "name": "Everlyn Token",
       "symbol": "LYN",
@@ -848,132 +861,15 @@
     },
     {
       "chainId": 56,
-      "address": "0x4c32964715e9a42F8d119bFA8917d57822d3aDF1",
-      "name": "NetX Token",
-      "symbol": "NETX",
+      "address": "0x85EAC5Ac2F758618dFa09bDbe0cf174e7d574D5B",
+      "name": "TRON",
+      "symbol": "TRX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/69164/large/netx-logo.jpeg?1757675112",
+      "logoURI": "https://raw.githubusercontent.com/KyberNetwork/ks-assets/main/img/token/trx.png",
       "extensions": {
-        "fewWrappedAddress": "0x0E718647dFd9a92Bb3818C4F746818dBEF7Ac13D",
-        "fewName": "Few Wrapped NetX Token",
-        "fewSymbol": "fwNETX"
-      }
-    },
-    {
-      "chainId": 56,
-      "address": "0x011EBe7d75E2C9D1E0bD0be0bEf5C36f0A90075F",
-      "name": "STABLE",
-      "symbol": "STABLE",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/38892.png",
-      "extensions": {
-        "fewWrappedAddress": "0x17dA17333f52E417DFAdA8bEa204E1d87d483Eb9",
-        "fewName": "Few Wrapped STABLE",
-        "fewSymbol": "fwSTABLE"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x6eFa9b8883DFb78fD75CD89d8474C44c3CBDa469",
-      "name": "DIA",
-      "symbol": "DIA",
-      "decimals": 6,
-      "logoURI": "",
-      "extensions": {
-        "fewWrappedAddress": "0x2959884E9298E04B9d625DC15f9b56e66f0bab24",
-        "fewName": "Few Wrapped DIA",
-        "fewSymbol": "fwDIA"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x6fBBbD8bFB1cd3986B1D05e7861a0f62F87DB74b",
-      "name": "Vision",
-      "symbol": "VSN",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/37322.png",
-      "extensions": {
-        "fewWrappedAddress": "0xa0EE765F97F0Fb97ffA7544EdC03f9BDb43E515C",
-        "fewName": "Few Wrapped Vision",
-        "fewSymbol": "fwVSN"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0xe93307B8Faa1C9d5CAe6f9Fe96F91549fb651a20",
-      "name": "Ontomir Chain",
-      "symbol": "OTM",
-      "decimals": 18,
-      "logoURI": "",
-      "extensions": {
-        "fewWrappedAddress": "0xEB9be0199495EF6AC11bC9028C57357E7527F952",
-        "fewName": "Few Wrapped Ontomir Chain",
-        "fewSymbol": "fwOTM"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x1009c5c11CDD44bfFeAC3C70dB7EB143df2fAAd1",
-      "name": "UpSwap",
-      "symbol": "Up",
-      "decimals": 18,
-      "logoURI": "",
-      "extensions": {
-        "fewWrappedAddress": "0x620d5E795cEc8965128D98D34dc63588982BC656",
-        "fewName": "Few Wrapped UpSwap",
-        "fewSymbol": "fwUp"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x37a645648dF29205C6261289983FB04ECD70b4B3",
-      "name": "Animecoin",
-      "symbol": "ANIME",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/35319.png",
-      "extensions": {
-        "fewWrappedAddress": "0xe009E01cb73904474837fa7dB72102B40Ad4F453",
-        "fewName": "Few Wrapped Animecoin",
-        "fewSymbol": "fwANIME"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0xe649e6a1F2afc63ca268C2363691ceCAF75CF47C",
-      "name": "iExec RLC",
-      "symbol": "RLC",
-      "decimals": 9,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/1637.png",
-      "extensions": {
-        "fewWrappedAddress": "0xa03eD7f2d3521594c33EBD48d8D9cd2a4E19e66d",
-        "fewName": "Few Wrapped iExec RLC",
-        "fewSymbol": "fwRLC"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x5181b7Dd097B42d7787ee78Efab86f43D4E12f44",
-      "name": "SpaceX (Reality Tokenized)",
-      "symbol": "rSPCX",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/40668.png",
-      "extensions": {
-        "fewWrappedAddress": "0x7Ee0357F8953697fF3385B3D048b9027Aa9a5663",
-        "fewName": "Few Wrapped SpaceX (Reality Tokenized)",
-        "fewSymbol": "fwrSPCX"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x485cb1ED5662a911EbA7f8547EB9E253cF43b8aE",
-      "name": "Robinhood Tokenized Stock (Reality)",
-      "symbol": "rHOOD",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/40620.png",
-      "extensions": {
-        "fewWrappedAddress": "0x032e6Cf7a4BF7C9090D447977E3e64271b8f6E71",
-        "fewName": "Few Wrapped Robinhood Tokenized Stock (Rea",
-        "fewSymbol": "fwrHOOD"
+        "fewWrappedAddress": "0x63ff5E52e55c605A1Eab55c0eA9FFbeA01f96706",
+        "fewName": "Few Wrapped TRON",
+        "fewSymbol": "fwTRX"
       }
     },
     {
@@ -991,6 +887,84 @@
     },
     {
       "chainId": 42161,
+      "address": "0x70f2EADf1CA1969FF42b0c78e9DA519e8937cbaF",
+      "name": "Edge",
+      "symbol": "EDGE",
+      "decimals": 18,
+      "logoURI": "",
+      "extensions": {
+        "fewWrappedAddress": "0xbB79CA5C8975EA68BB15B43ED690634c1F175fEa",
+        "fewName": "Few Wrapped Edge",
+        "fewSymbol": "fwEDGE"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x7f9FBf9bDd3F4105C478b996B648FE6e828a1e98",
+      "name": "ApeCoin",
+      "symbol": "APE",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/18876.png",
+      "extensions": {
+        "fewWrappedAddress": "0x8aC15166D5Ae989f0FD3D687d1C924580aEe30D2",
+        "fewName": "Few Wrapped ApeCoin",
+        "fewSymbol": "fwAPE"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0xcAFcD85D8ca7Ad1e1C6F82F651fA15E33AEfD07b",
+      "name": "WOO Network",
+      "symbol": "WOO",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/12921/large/WOO_Logos_2023_Profile_Pic_WOO.png?1696512709",
+      "extensions": {
+        "fewWrappedAddress": "0xF7B27f66f1d9AA4d54E9B3FA32A544C420bb8f6E",
+        "fewName": "Few Wrapped WOO Network",
+        "fewSymbol": "fwWOO"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x13140c368eD9eDB0AD446EF2A6FD4DF6ef241319",
+      "name": "AEON",
+      "symbol": "AEON",
+      "decimals": 18,
+      "logoURI": "",
+      "extensions": {
+        "fewWrappedAddress": "0xBDcE2B02796098255156532BDaF0Be09765d6c3E",
+        "fewName": "Few Wrapped AEON",
+        "fewSymbol": "fwAEON"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x6fBBbD8bFB1cd3986B1D05e7861a0f62F87DB74b",
+      "name": "Vision",
+      "symbol": "VSN",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/37322.png",
+      "extensions": {
+        "fewWrappedAddress": "0xa0EE765F97F0Fb97ffA7544EdC03f9BDb43E515C",
+        "fewName": "Few Wrapped Vision",
+        "fewSymbol": "fwVSN"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x861A85a78C371bc0A02675bbe00a4cbC0826b421",
+      "name": "Circle Tokenized Stock (Reality)",
+      "symbol": "rCRCL",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/40635.png",
+      "extensions": {
+        "fewWrappedAddress": "0x9a6038bE7c7d25ca7165EFEeEEC4771C5B6A9f43",
+        "fewName": "Few Wrapped Circle Tokenized Stock (Realit",
+        "fewSymbol": "fwrCRCL"
+      }
+    },
+    {
+      "chainId": 42161,
       "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
       "name": "Coinbase Wrapped BTC",
       "symbol": "cbBTC",
@@ -1000,19 +974,6 @@
         "fewWrappedAddress": "0x8eB1D4D7741Fa1Aed444a2423c04A4a2735653DA",
         "fewName": "Few Wrapped Coinbase Wrapped BTC",
         "fewSymbol": "fwcbBTC"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
-      "name": "Wrapped BTC",
-      "symbol": "WBTC",
-      "decimals": 8,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/2d0f304e-0b0b-4c8b-9fc5-7d62bd5ee722.png",
-      "extensions": {
-        "fewWrappedAddress": "0x0c5EC8a8AE241091A5AcB8fFaA165895E0A9aEc7",
-        "fewName": "Few Wrapped Wrapped BTC",
-        "fewSymbol": "fwWBTC"
       }
     },
     {
@@ -1030,6 +991,110 @@
     },
     {
       "chainId": 42161,
+      "address": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC",
+      "decimals": 8,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/2d0f304e-0b0b-4c8b-9fc5-7d62bd5ee722.png",
+      "extensions": {
+        "fewWrappedAddress": "0x0c5EC8a8AE241091A5AcB8fFaA165895E0A9aEc7",
+        "fewName": "Few Wrapped Wrapped BTC",
+        "fewSymbol": "fwWBTC"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x45D9831d8751B2325f3DBf48db748723726e1C8c",
+      "name": "EverValueCoin",
+      "symbol": "EVA",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/33342.png",
+      "extensions": {
+        "fewWrappedAddress": "0xAb196582C7cd754D501B9a3bCbbFf841c655baa7",
+        "fewName": "Few Wrapped EverValueCoin",
+        "fewSymbol": "fwEVA"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x60bf4E7cF16Ff34513514b968483B54Beff42a81",
+      "name": "ViciCoin",
+      "symbol": "VCNT",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/28656.png",
+      "extensions": {
+        "fewWrappedAddress": "0xBEa2f0Dd185a189e50e718ca9962286E232282b1",
+        "fewName": "Few Wrapped ViciCoin",
+        "fewSymbol": "fwVCNT"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x11e969e9B3f89cB16D686a03Cd8508C9fC0361AF",
+      "name": "Axelar Wrapped LAVA",
+      "symbol": "LAVA",
+      "decimals": 6,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/37354/large/lava_logo.png?1714098423",
+      "extensions": {
+        "fewWrappedAddress": "0x14728380Ab99b21a823956D525B056E558a66E07",
+        "fewName": "Few Wrapped Axelar Wrapped LAVA",
+        "fewSymbol": "fwLAVA"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0xe93307B8Faa1C9d5CAe6f9Fe96F91549fb651a20",
+      "name": "Ontomir Chain",
+      "symbol": "OTM",
+      "decimals": 18,
+      "logoURI": "",
+      "extensions": {
+        "fewWrappedAddress": "0xEB9be0199495EF6AC11bC9028C57357E7527F952",
+        "fewName": "Few Wrapped Ontomir Chain",
+        "fewSymbol": "fwOTM"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x6eFa9b8883DFb78fD75CD89d8474C44c3CBDa469",
+      "name": "DIA",
+      "symbol": "DIA",
+      "decimals": 6,
+      "logoURI": "",
+      "extensions": {
+        "fewWrappedAddress": "0x2959884E9298E04B9d625DC15f9b56e66f0bab24",
+        "fewName": "Few Wrapped DIA",
+        "fewSymbol": "fwDIA"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x37a645648dF29205C6261289983FB04ECD70b4B3",
+      "name": "Animecoin",
+      "symbol": "ANIME",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/35319.png",
+      "extensions": {
+        "fewWrappedAddress": "0xe009E01cb73904474837fa7dB72102B40Ad4F453",
+        "fewName": "Few Wrapped Animecoin",
+        "fewSymbol": "fwANIME"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x7dfF72693f6A4149b17e7C6314655f6A9F7c8B33",
+      "name": "Gho Token",
+      "symbol": "GHO",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/22151ee5-e005-47ae-8057-24001744eab91720356405311.png",
+      "extensions": {
+        "fewWrappedAddress": "0x42AB3D55C3a88d13aeab95711076d10Aaa190845",
+        "fewName": "Few Wrapped Gho Token",
+        "fewSymbol": "fwGHO"
+      }
+    },
+    {
+      "chainId": 42161,
       "address": "0x12C2dE43878FB1A06C1Ead481f11E0C693a719c7",
       "name": "DGrid AI",
       "symbol": "DGAI",
@@ -1043,134 +1108,29 @@
     },
     {
       "chainId": 42161,
-      "address": "0x4E200fE2f3eFb977d5fd9c430A41531FB04d97B8",
-      "name": "Orderly Network",
-      "symbol": "ORDER",
+      "address": "0x441Fcb23dFe8289cf572126FEDCf450974ADc891",
+      "name": "RBTC",
+      "symbol": "RBTC",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/38501/large/Orderly_Network_Coingecko_200*200.png?1717751359",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/5070/large/RBTC-logo.png?1718152038",
       "extensions": {
-        "fewWrappedAddress": "0x8108Ff311D4BaC139d839c0429385b839848dD77",
-        "fewName": "Few Wrapped Orderly Network",
-        "fewSymbol": "fwORDER"
+        "fewWrappedAddress": "0x682e73f99E0B12D4838a128742144dd7744D59A9",
+        "fewName": "Few Wrapped RBTC",
+        "fewSymbol": "fwRBTC"
       }
     },
     {
       "chainId": 42161,
-      "address": "0x289ba1701C2F088cf0faf8B3705246331cB8A839",
-      "name": "Livepeer",
-      "symbol": "LPT",
+      "address": "0x6985884C4392D348587B19cb9eAAf157F13271cd",
+      "name": "LayerZero",
+      "symbol": "ZRO",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/7137/large/logo-circle-green.png?1696507437",
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/f645e627-34c6-494e-b5e6-8b1b4a8e65ec1720517753508.jpg",
       "extensions": {
-        "fewWrappedAddress": "0xF344428b6b608D1F5f88d4a6c66f7A3d8D69BC15",
-        "fewName": "Few Wrapped Livepeer",
-        "fewSymbol": "fwLPT"
+        "fewWrappedAddress": "0x274C9CA19a2E188560Fb67357c8300F0debbf213",
+        "fewName": "Few Wrapped LayerZero",
+        "fewSymbol": "fwZRO"
       }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x539bdE0d7Dbd336b79148AA742883198BBF60342",
-      "name": "MAGIC",
-      "symbol": "MAGIC",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/18623/large/magic.png?1696518095",
-      "extensions": {
-        "fewWrappedAddress": "0xB8d7688857abdE342D24A06E64fbd94cC5182580",
-        "fewName": "Few Wrapped MAGIC",
-        "fewSymbol": "fwMAGIC"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
-      "name": "GMX",
-      "symbol": "GMX",
-      "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/KyberNetwork/ks-assets/main/img/token/GMX.svg",
-      "extensions": {
-        "fewWrappedAddress": "0x5e557cBe51bF1dcd62CDBa7f1c4076DaE14F3487",
-        "fewName": "Few Wrapped GMX",
-        "fewSymbol": "fwGMX"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x11cDb42B0EB46D95f990BeDD4695A6e3fA034978",
-      "name": "Curve DAO Token",
-      "symbol": "CRV",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/12124/large/Curve.png?1696511967",
-      "extensions": {
-        "fewWrappedAddress": "0x50Cd3719F0c832bC22426B6d6B0e1862c91445C5",
-        "fewName": "Few Wrapped Curve DAO Token",
-        "fewSymbol": "fwCRV"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x498Bf2B1e120FeD3ad3D42EA2165E9b73f99C1e5",
-      "name": "Curve.Fi USD Stablecoin",
-      "symbol": "crvUSD",
-      "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/52fdb45c-e391-41a6-af86-32c5e66a46221720516605187.jpeg",
-      "extensions": {
-        "fewWrappedAddress": "0xA301490aF5e52E790F185216036b6d816273615E",
-        "fewName": "Few Wrapped Curve.Fi USD Stablecoin",
-        "fewSymbol": "fwcrvUSD"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0xc87B37a581ec3257B734886d9d3a581F5A9d056c",
-      "name": "Aethir Token",
-      "symbol": "ATH",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/30083.png",
-      "extensions": {
-        "fewWrappedAddress": "0x9D514C8A22529b074394E9C83af6Ff0810eEED37",
-        "fewName": "Few Wrapped Aethir Token",
-        "fewSymbol": "fwATH"
-      }
-    },
-    {
-      "chainId": 999,
-      "address": "0xF115FF708A795cD0E06531Dec57ed716138bE8BD",
-      "name": "EQX Tokenized SPCX",
-      "symbol": "EQSPCX",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102180182/large/EQSPCX.png?1794208773"
-    },
-    {
-      "chainId": 999,
-      "address": "0xE2d2959f89B6389DeB624bF076Fe7D9E5401f377",
-      "name": "Monetrix USD",
-      "symbol": "USDM",
-      "decimals": 6,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174243/large/monetrix.png?1782722620"
-    },
-    {
-      "chainId": 999,
-      "address": "0x4F9E014f620D83b08342C8BDFf3043fb2220b727",
-      "name": "QONE",
-      "symbol": "QONE",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/39537.png"
-    },
-    {
-      "chainId": 999,
-      "address": "0x2d561B24e754B105bb0DF34A3345AAC1fe805210",
-      "name": "Ensemble BULL Vault Share",
-      "symbol": "BULL",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102180366/large/ensemble.jpg?1795169198"
-    },
-    {
-      "chainId": 999,
-      "address": "0x9FDBdA0A5e284c32744D2f17Ee5c74B284993463",
-      "name": "Unit Bitcoin",
-      "symbol": "UBTC",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55066/large/ubtc.jpg?1743580113"
     },
     {
       "chainId": 999,
@@ -1182,51 +1142,67 @@
     },
     {
       "chainId": 999,
-      "address": "0x27eC642013bcB3D80CA3706599D3cdA04F6f4452",
-      "name": "Unit Pump",
-      "symbol": "UPUMP",
+      "address": "0x2d561B24e754B105bb0DF34A3345AAC1fe805210",
+      "name": "Ensemble BULL Vault Share",
+      "symbol": "BULL",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102180366/large/ensemble.jpg?1795169198"
+    },
+    {
+      "chainId": 999,
+      "address": "0xd5EE1c81fE161e985dce6b90713c965f9979cf80",
+      "name": "TREAD",
+      "symbol": "TREAD",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174405/large/TREAD_token_mark_500x500_black.png?1788233589"
+    },
+    {
+      "chainId": 999,
+      "address": "0x9FDBdA0A5e284c32744D2f17Ee5c74B284993463",
+      "name": "Unit Bitcoin",
+      "symbol": "UBTC",
+      "decimals": 8,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55066/large/ubtc.jpg?1743580113"
+    },
+    {
+      "chainId": 999,
+      "address": "0x29dbF86A8c48EA4331e28b3c1EAE824A2A45996a",
+      "name": "BRIDGE",
+      "symbol": "BRIDGE",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69080/large/hybridge.png?1757430179"
+    },
+    {
+      "chainId": 999,
+      "address": "0x4F9E014f620D83b08342C8BDFf3043fb2220b727",
+      "name": "QONE",
+      "symbol": "QONE",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/39537.png"
+    },
+    {
+      "chainId": 999,
+      "address": "0x94e8396e0869c9F2200760aF0621aFd240E1CF38",
+      "name": "Staked HYPE Shares",
+      "symbol": "WSTHYPE",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54722/large/hyperliquid.png?1741232793"
+    },
+    {
+      "chainId": 999,
+      "address": "0xf4D9235269a96aaDaFc9aDAe454a0618eBE37949",
+      "name": "Tether Gold Tokens",
+      "symbol": "XAUT0",
       "decimals": 6,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/67362/large/pump.jpg?1752548000"
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/37082.png"
     },
     {
       "chainId": 999,
-      "address": "0x9628BBa16DB41EA7fe1FD84f9CE53bC27c63f59b",
-      "name": "Derive",
-      "symbol": "DRV",
-      "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/e22a0717-750c-4126-bfa9-2b536a5ea95d1785912682927.jpg"
-    },
-    {
-      "chainId": 999,
-      "address": "0x9b498C3c8A0b8CD8BA1D9851d40D186F1872b44E",
-      "name": "Purr",
-      "symbol": "PURR",
-      "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/34332.png"
-    },
-    {
-      "chainId": 999,
-      "address": "0x555570a286F15EbDFE42B66eDE2f724Aa1AB5555",
-      "name": "Ramses",
-      "symbol": "RAM",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/70707/large/RAM.png?1763213034"
-    },
-    {
-      "chainId": 999,
-      "address": "0xa8ddb5Cd96b5222AFe198316E9A57CAA642850D5",
-      "name": "Wrapped NVIDIA xStock",
-      "symbol": "wNVDAx",
-      "decimals": 18,
-      "logoURI": ""
-    },
-    {
-      "chainId": 999,
-      "address": "0x07c57E32a3C29D5659bda1d3EFC2E7BF004E3035",
-      "name": "Nest",
-      "symbol": "NEST",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102172829/large/nest_twitter_logo_%281%29.png?1776086865"
+      "address": "0xE2d2959f89B6389DeB624bF076Fe7D9E5401f377",
+      "name": "Monetrix USD",
+      "symbol": "USDM",
+      "decimals": 6,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174243/large/monetrix.png?1782722620"
     },
     {
       "chainId": 999,
@@ -1246,43 +1222,11 @@
     },
     {
       "chainId": 999,
-      "address": "0xBe6727B535545C67d5cAa73dEa54865B92CF7907",
-      "name": "Unit Ethereum",
-      "symbol": "UETH",
+      "address": "0x5748ae796AE46A4F1348a1693de4b50560485562",
+      "name": "Looped HYPE",
+      "symbol": "LHYPE",
       "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/b3155acc-9092-4d53-a9c3-82d3298391da1752499265607.png"
-    },
-    {
-      "chainId": 999,
-      "address": "0x068f321Fa8Fb9f0D135f290Ef6a3e2813e1c8A29",
-      "name": "Unit Solana",
-      "symbol": "USOL",
-      "decimals": 9,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/67159/large/solana.jpg?1751940039"
-    },
-    {
-      "chainId": 999,
-      "address": "0xb88339CB7199b77E23DB6E890353E22632Ba630f",
-      "name": "USDC",
-      "symbol": "USDC",
-      "decimals": 6,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png"
-    },
-    {
-      "chainId": 999,
-      "address": "0xf4D9235269a96aaDaFc9aDAe454a0618eBE37949",
-      "name": "Tether Gold Tokens",
-      "symbol": "XAUT0",
-      "decimals": 6,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/37082.png"
-    },
-    {
-      "chainId": 999,
-      "address": "0x4C1AE29c159838fC1b224636E28E086EB69101f7",
-      "name": "Wrapped Nasdaq xStock",
-      "symbol": "wQQQx",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102179491/large/wqqqx.png?1791956037"
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54816/large/loopedhype_logo_transparent.png?1741850425"
     },
     {
       "chainId": 999,
@@ -1293,12 +1237,60 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/51085/large/Catbal_Minilogo.png?1732046278"
     },
     {
-      "chainId": 4663,
-      "address": "0x12f190a9F9d7D37a250758b26824B97CE941bF54",
-      "name": "Amazon • Robinhood Token",
-      "symbol": "AMZN",
+      "chainId": 999,
+      "address": "0x07c57E32a3C29D5659bda1d3EFC2E7BF004E3035",
+      "name": "Nest",
+      "symbol": "NEST",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174126/large/0x12f190a9f9d7d37a250758b26824b97ce941bf54.png?1782444606"
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102172829/large/nest_twitter_logo_%281%29.png?1776086865"
+    },
+    {
+      "chainId": 999,
+      "address": "0x27eC642013bcB3D80CA3706599D3cdA04F6f4452",
+      "name": "Unit Pump",
+      "symbol": "UPUMP",
+      "decimals": 6,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/67362/large/pump.jpg?1752548000"
+    },
+    {
+      "chainId": 999,
+      "address": "0x9b498C3c8A0b8CD8BA1D9851d40D186F1872b44E",
+      "name": "Purr",
+      "symbol": "PURR",
+      "decimals": 18,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/34332.png"
+    },
+    {
+      "chainId": 999,
+      "address": "0x33Af3c2540Ba72054e044EFe504867B39aE421f5",
+      "name": "Unit Plasma",
+      "symbol": "UXPL",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69561/large/plasma.png?1759039851"
+    },
+    {
+      "chainId": 999,
+      "address": "0xBe6727B535545C67d5cAa73dEa54865B92CF7907",
+      "name": "Unit Ethereum",
+      "symbol": "UETH",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/b3155acc-9092-4d53-a9c3-82d3298391da1752499265607.png"
+    },
+    {
+      "chainId": 999,
+      "address": "0xF115FF708A795cD0E06531Dec57ed716138bE8BD",
+      "name": "EQX Tokenized SPCX",
+      "symbol": "EQSPCX",
+      "decimals": 8,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102180182/large/EQSPCX.png?1794208773"
+    },
+    {
+      "chainId": 999,
+      "address": "0x068f321Fa8Fb9f0D135f290Ef6a3e2813e1c8A29",
+      "name": "Unit Solana",
+      "symbol": "USOL",
+      "decimals": 9,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/67159/large/solana.jpg?1751940039"
     },
     {
       "chainId": 4663,
@@ -1310,27 +1302,35 @@
     },
     {
       "chainId": 4663,
-      "address": "0xb0007D59fE4050A1636c2fa19038973d16481337",
-      "name": "RYFT",
-      "symbol": "RYFT",
+      "address": "0x2E8c31162b855A2ffa90F6F8634643Ad6F111e18",
+      "name": "Artificial Inu",
+      "symbol": "AI",
       "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/f5e42afa-7cb5-46a6-9d29-13fd15b8b46b.png"
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/c55899b8-8231-4f03-aeed-ada1f28c20261784788313414.jpg"
     },
     {
       "chainId": 4663,
-      "address": "0x63C12667638f2Ae6fC6ae09B43D98Ec84a8586eA",
-      "name": "Wrapped Staked NET",
-      "symbol": "wsNET",
+      "address": "0xc6911796042b15d7Fa4F6CDe69e245DdCd3d9c31",
+      "name": "Virtuals Protocol",
+      "symbol": "VIRTUAL",
       "decimals": 18,
-      "logoURI": ""
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/29420.png"
     },
     {
       "chainId": 4663,
-      "address": "0x156E175DD063a8cE274C50654eF40e0032b3fbcF",
-      "name": "Broadcom • Robinhood Token",
-      "symbol": "AVGO",
+      "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+      "name": "Pons",
+      "symbol": "PONS",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174164/large/0x156e175dd063a8ce274c50654ef40e0032b3fbcf.png?1782444707"
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/99cb6fd9-ad94-4b7c-a722-d445a9b9ceef1784090007449.jpg"
+    },
+    {
+      "chainId": 4663,
+      "address": "0xD5f1afEA47b1A9eab414D2ee740cF1d6d039E725",
+      "name": "microduck",
+      "symbol": "microduck",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/53970c91-1045-4a72-aba3-429b464bef9b1787893131972.jpg"
     },
     {
       "chainId": 4663,
@@ -1342,19 +1342,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xab093dEF657F15dF31b33922A95e047aDd645B29",
-      "name": "MUSHROOM",
-      "symbol": "SHROOM",
+      "address": "0x5Cb6F181081301b44905F3ae15419112ecaBd8A6",
+      "name": "pipedog",
+      "symbol": "PIPEDOG",
       "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/f5cc67a6-ef34-46c6-8cee-0d7121b6a42f1788511724614.jpg"
-    },
-    {
-      "chainId": 4663,
-      "address": "0xfCE34D21A92069100E3226638140706cF03a266E",
-      "name": "Goldstein",
-      "symbol": "GLDSTN",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102179092/large/13C4593B-E474-42D8-82EE-3F3BF3C376A5.jpeg?1791136194"
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/533fa659-c60d-480f-8750-d891ff36e32e1785731331978.jpg"
     },
     {
       "chainId": 4663,
@@ -1366,51 +1358,51 @@
     },
     {
       "chainId": 4663,
-      "address": "0x894E1EC2D74FFE5AEF8Dc8A9e84686acCB964F2A",
-      "name": "Palantir Technologies • Robinhood Token",
-      "symbol": "PLTR",
+      "address": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
+      "name": "Circle Internet Group • Robinhood Token",
+      "symbol": "CRCL",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174117/large/0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a.png?1782444583"
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174121/large/0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5.png?1782444593"
     },
     {
       "chainId": 4663,
-      "address": "0xe8ffd7e24187F72afB08d75B1bb13088A989a791",
-      "name": "Delta",
-      "symbol": "DELTA",
-      "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/a835dff9-5e62-4225-b616-9d4dacb2ea2f1786079093282.jpg"
+      "address": "0xCEC185eB182c47d1bA1EFc84e6959e18cd620Be4",
+      "name": "Coinbase Wrapped BTC",
+      "symbol": "cbBTC",
+      "decimals": 8,
+      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png"
     },
     {
       "chainId": 4663,
-      "address": "0x5e81213613b6B86EaB4c6c50d718d34359459786",
-      "name": "Take-Two Interactive Software • Robinhood Token",
-      "symbol": "TTWO",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174176/large/0x5e81213613b6b86eab4c6c50d718d34359459786.png?1782444740"
-    },
-    {
-      "chainId": 4663,
-      "address": "0xF0C4BF4C582cb3836e98394b1d4e7B7281101bE8",
-      "name": "Roblox • Robinhood Token",
-      "symbol": "RBLX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174202/large/0xf0c4bf4c582cb3836e98394b1d4e7b7281101be8.png?1782444808"
-    },
-    {
-      "chainId": 4663,
-      "address": "0x9e148C5716b5aAdCFD3B71cEAE9EE7a9e22C29E2",
-      "name": "Aero",
-      "symbol": "xAERO",
-      "decimals": 18,
+      "address": "0x5BE5B092ad0D1f0C81f394F0E00086196115779c",
+      "name": "Goldstein Robinhood Chain Index",
+      "symbol": "gHOOD",
+      "decimals": 12,
       "logoURI": ""
     },
     {
       "chainId": 4663,
-      "address": "0x0E0d2C89a5a019FE1cF762e5e33187631DACC21B",
-      "name": "Chump Coin",
-      "symbol": "CHUMP",
+      "address": "0xec262a75e413fAfD0dF80480274532C79D42da09",
+      "name": "Strategy Inc. • Robinhood Token",
+      "symbol": "MSTR",
       "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/41899.png"
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174143/large/0xec262a75e413fafd0df80480274532c79d42da09.png?1782444651"
+    },
+    {
+      "chainId": 4663,
+      "address": "0x47b537f7c2c2183967fE5ba883291B8ADA490dB6",
+      "name": "OffRouter",
+      "symbol": "OFFROUTER",
+      "decimals": 18,
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/34759c23-2f4b-4f6b-b0c7-92493f1744ff.jpg"
+    },
+    {
+      "chainId": 4663,
+      "address": "0x378A50eaC56f45Fb74e4cE7F1962dbCA33515c14",
+      "name": "Meridian Capital",
+      "symbol": "MCD",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102179205/large/meridian-mark-1024.png?1791342218"
     },
     {
       "chainId": 4663,
@@ -1422,35 +1414,43 @@
     },
     {
       "chainId": 4663,
-      "address": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
-      "name": "Circle Internet Group • Robinhood Token",
-      "symbol": "CRCL",
+      "address": "0x94641b97010608C3827fB058074889f19868FF33",
+      "name": "Commander Vrax",
+      "symbol": "VRAX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174121/large/0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5.png?1782444593"
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/30c670cf-bb78-4891-a496-2d9bac6f2ef3.png"
     },
     {
       "chainId": 4663,
-      "address": "0xc72b96e0E48ecd4DC75E1e45396e26300BC39681",
-      "name": "Intel • Robinhood Token",
-      "symbol": "INTC",
+      "address": "0x18E674231A58c239Dc7DaeDcffE15Ec3A24cff5c",
+      "name": "Hookr.fun",
+      "symbol": "HOOKR",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174118/large/0xc72b96e0e48ecd4dc75e1e45396e26300bc39681.png?1782444585"
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/7f70d857-3358-4c34-beff-9b093273734f1786079060813.jpg"
     },
     {
       "chainId": 4663,
-      "address": "0x91A2DAe9699f0B82540B5886b0d8759C22820bA3",
-      "name": "musebook",
-      "symbol": "musebook",
+      "address": "0xc0e6a1E1e37129b839AC8Ec12A24CeEdaF2b13F7",
+      "name": "Starship",
+      "symbol": "STARSHIP",
       "decimals": 18,
-      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/b07513b5-a5bb-48f2-9103-2efa8cf3a29d.jpg"
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/26a276ce-175a-420c-b3e8-46ba2fb0c0c5.jpg"
     },
     {
       "chainId": 4663,
-      "address": "0xc6911796042b15d7Fa4F6CDe69e245DdCd3d9c31",
-      "name": "Virtuals Protocol",
-      "symbol": "VIRTUAL",
+      "address": "0xb0007D59fE4050A1636c2fa19038973d16481337",
+      "name": "RYFT",
+      "symbol": "RYFT",
       "decimals": 18,
-      "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/29420.png"
+      "logoURI": "https://storage.googleapis.com/ks-setting-1d682dca/f5e42afa-7cb5-46a6-9d29-13fd15b8b46b.png"
+    },
+    {
+      "chainId": 4663,
+      "address": "0xB33eb16782776b4D738c0Fd643577cb0284Db610",
+      "name": "Hey Research Lab",
+      "symbol": "HEY",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176950/large/2026-09-10_02.15.14.jpg?1789106470"
     }
   ]
 }
